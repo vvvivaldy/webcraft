@@ -1,0 +1,31 @@
+АНТИНЕЙРОСЛОП · Промпт для сайта
+
+Используй этот бриф вместе с моим ТЗ. Сделай живой, узнаваемый сайт. Перед кодом открой 2–3 конкретных референса из списка. Укажи, какой приём берёшь из каждого и зачем. Это может быть композиция, типографика, подача продукта или механика перехода. Собери своё направление под аудиторию и задачу. Если ссылка недоступна, возьми другой пример.
+
+Начни с первого экрана. Его главная мысль и следующий шаг должны считываться сразу. Используй реальный контент, конкретные тексты, выразительную типографику и визуалы в тему. Свяжи секции общей сеткой, отступами и палитрой. Убери рандомные градиенты, одинаковые карточки, бейджи для вида и тексты, которые подошли бы любому продукту.
+
+Бери отдельные компоненты под текущий стек и адаптируй под дизайн. Проверяй лицензии на код, шрифты и визуалы. Для простого движения хватит CSS. Для сложного выбирай одну подходящую библиотеку. Добавляй 3D или плавный скролл, когда они помогают сценарию. Для тяжёлых эффектов сделай статичный вариант.
+
+Открой готовый сайт в браузере на мобильной и десктопной ширине. Пройди основной сценарий, сверь состояния с Checklist Design. Проверь клавиатуру, видимый фокус, формы, переполнение и prefers-reduced-motion. Исправь проблемы. В итоговом сообщении укажи, какие конкретные референсы повлияли на результат и что проверил.
+
+Референсы сайтов и интерфейсов
+Стили и DESIGN.md · https://styles.refero.design/ · https://ui.gradientdeck.com/
+Лендинги · https://godly.design/ · https://landdding.com/ · https://recent.design/ · https://designbookmark.com/
+Экраны, движение и футеры · https://mobbin.com/ · https://60fps.design/ · https://footer.design/
+Презентации, публикации и макеты · https://www.deck.gallery/ · https://on.design/ · https://posts.design/ · https://wonderlist.design/
+
+Компоненты, шаблоны, визуалы
+https://21st.dev/ · https://uiverse.io/ · https://beui.dev/ · https://motionin.design/ · https://sakuga-vfx.vercel.app/gallery/ · https://github.com/finktheartist/sakuga-vfx
+https://modulify.ai/ · https://modulify.ai/templates · https://iconly.design/ · https://fontinlogo.com/ · https://www.logotouse.com/ · https://backgrounds.supply/
+Чек-лист · https://www.checklist.design/
+
+Движение · Motion, Anime.js, GSAP, Lenis
+https://github.com/motiondivision/motion · https://github.com/juliangarnier/anime · https://github.com/greensock/GSAP · https://github.com/darkroomengineering/lenis/tree/main
+Интерполяция · https://github.com/franciscop/ola · https://github.com/jeremyckahn/shifty · https://github.com/CreateJS/TweenJS
+2D и частицы · https://github.com/airbnb/lottie-web · https://github.com/jonobr1/two.js · https://github.com/konvajs/konva · https://github.com/drawcall/Proton
+
+Фон и 3D · https://www.vantajs.com/ · https://github.com/mrdoob/three.js · https://github.com/BabylonJS/Babylon.js · https://github.com/lume/lume
+Golden Line, процедурная 3D-сцена · https://starknightt.github.io/golden-line/ · https://github.com/StarKnightt/golden-line
+3D-ассеты и игровые сцены · https://github.com/blender/blender · https://github.com/godotengine/godot
+
+Видео и GIF · https://github.com/nexu-io/openmotion · https://github.com/remotion-dev/skills · https://github.com/motion-canvas/motion-canvas · https://github.com/ManimCommunity/manim · https://github.com/mattdesl/gifenc · https://paperanimation.ai/
