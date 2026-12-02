@@ -25,4 +25,4 @@ Start the task with `$webcraft` to invoke the installed skill directly.
 | [Art direction](references/art-direction.md) | How to study references, define a design direction, and make composition, type, and asset choices. |
 | [Interaction and motion](references/interaction-and-motion.md) | Component states, keyboard and touch behavior, motion, and when to use a library. |
 | [Browser review](references/browser-review.md) | What to check in the running site and how to report what was verified. |
-| [Reference catalog](references/catalog.md) | 51 sources, including visual galleries, components, motion tools, and 3D examples. |
+| [Reference catalog](references/catalog.md) | 52 sources, including visual galleries, components, motion tools, and 3D examples. |

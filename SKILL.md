@@ -43,7 +43,7 @@ Use specific copy and credible assets. Keep claims, testimonials, prices, and me
 
 Open the material relevant to the task. These links also work when Webcraft is passed to an agent as a URL.
 
-- [Reference catalog](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/references/catalog.md) for 51 sources organized by job.
+- [Reference catalog](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/references/catalog.md) for 52 sources organized by job.
 - [Art direction](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/references/art-direction.md) for research, creative decisions, and responsive composition.
 - [Interaction and motion](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/references/interaction-and-motion.md) for states, accessible controls, and technology selection.
 - [Browser review](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/references/browser-review.md) for visual, behavioral, and performance checks.

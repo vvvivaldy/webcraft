@@ -68,6 +68,7 @@ For a landing page, start with composition and brand. For an application, start 
 | Source | What it is useful for |
 | --- | --- |
 | [OpenMotion](https://github.com/nexu-io/openmotion) | Study `MOTION.md` examples, storyboards, and motion graphics production. |
+| [Curio Motion](https://github.com/vvvivaldy/curio-motion) | Author editable 2D and 2.5D character scenes in TypeScript. PixiJS draws vector geometry and Remotion handles seekable preview and local MP4 export. Use the source checkout or a release ZIP. |
 | [Remotion Skills](https://github.com/remotion-dev/skills) | Read agent guidance when producing video with Remotion. |
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Render animated scenes described in TypeScript. |
 | [Manim](https://github.com/ManimCommunity/manim) | Create explanatory mathematical animations. |

@@ -27,6 +27,7 @@ Use a working tool already in the project when it fits. Add a dependency when it
 | Component or layout transitions | Motion or Anime.js if they fit the stack and the type of transition. | Multiple dependent elements, timeline controls, or precise sequencing. |
 | Coordinated timelines or scroll-linked storytelling | GSAP where precise timelines matter. Keep native scroll where it serves the experience. | Lenis only when scroll interpolation is part of the creative direction and the core behavior survives without it. |
 | Prepared motion asset | Optimized video or Lottie Web according to the asset format, controls, and rendering cost. | A timeline renderer if the deliverable includes custom generated video. |
+| Original character animation | Curio Motion when the brief calls for an editable, seekable scene drawn in TypeScript. | Open the source project's authoring guide. Export an MP4 for the site when the scene only needs playback. |
 | Data-rich 2D interactions, particles, or editors | DOM or SVG for modest scenes, Canvas for representative workloads that need it. | Two.js, Konva, or Proton when their drawing, interaction, or particle primitives cover a real need. |
 | Experiential background or interactive 3D | Start with a poster or static composition. Add Vanta, Three.js, or Babylon.js if the scene carries the experience. | A dedicated 3D workflow when camera, scene data, or interaction cannot be represented adequately in simpler media. |
 
