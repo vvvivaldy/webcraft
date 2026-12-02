@@ -1,22 +1,28 @@
 # Webcraft
 
-Навык для Codex и других агентов с поддержкой `SKILL.md`. Помогает найти подходящие референсы, собрать из них своё визуальное направление и проверить готовый сайт в браузере.
+An agent skill for designing, building, and polishing distinctive websites. Webcraft helps an agent turn real references into a coherent direction, implement the primary experience, and review it in a browser.
 
-- [TELEGRAM.txt](TELEGRAM.txt) — одно самостоятельное сообщение для «Избранного» в Telegram или чата с агентом.
-- [SKILL.md](SKILL.md) — инструкции по дизайну, реализации и проверке интерфейса.
-- [Каталог источников](references/catalog.md) — 51 ссылка на галереи, компоненты, демо и репозитории.
+Use it for landing pages, editorial sites, portfolios, and application interfaces. The workflow scales down to an individual layout or interaction without requiring a redesign.
 
-## Поделиться с агентом
+## Use it from a link
 
-Отправь агенту ссылку на навык вместе с ТЗ. По ней открывается текст инструкций без входа в GitHub. [Прямая ссылка на SKILL.md](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/SKILL.md)
+Send the agent the raw skill URL with your project brief. The skill and its guides are readable without a GitHub account. [Open SKILL.md](https://raw.githubusercontent.com/vvvivaldy/webcraft/main/SKILL.md)
 
-## Установка в Codex
+## Install it in Codex
 
 ```bash
 mkdir -p "$HOME/.agents/skills"
 git clone https://github.com/vvvivaldy/webcraft.git "$HOME/.agents/skills/webcraft"
 ```
 
-Если навык сразу не появился в списке, открой новый чат или перезапусти Codex. Чтобы вызвать его явно, начни задачу с `$webcraft`.
+Start the task with `$webcraft` to invoke the installed skill directly.
 
-> $webcraft Сделай лендинг для моей студии керамики. Главное действие — запись на мастер-класс. Используй фотографии из проекта и проверь сценарий записи на телефоне.
+## Guides
+
+| Guide | What it covers |
+| --- | --- |
+| [SKILL.md](SKILL.md) | The core workflow, from scoping to browser review. |
+| [Art direction](references/art-direction.md) | How to study references, define a design direction, and make composition, type, and asset choices. |
+| [Interaction and motion](references/interaction-and-motion.md) | Component states, keyboard and touch behavior, motion, and when to use a library. |
+| [Browser review](references/browser-review.md) | What to check in the running site and how to report what was verified. |
+| [Reference catalog](references/catalog.md) | 51 sources, including visual galleries, components, motion tools, and 3D examples. |

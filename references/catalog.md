@@ -1,73 +1,75 @@
-# Каталог источников
+# Reference catalog
 
-Выбирай ресурсы по задаче. Галереи помогают найти примеры, а официальные репозитории и документация помогают понять реализацию и условия использования.
+Start with the section that addresses your decision and open a few specific examples. Galleries help you find approaches. Official repositories and documentation help you understand implementation and usage terms.
 
-## Композиция, стиль и сценарии
+For a landing page, start with composition and brand. For an application, start with real flows and component states. For an expressive effect, identify the interaction first, then choose a suitable tool. Use Checklist Design to cross-check the states relevant to your screen.
 
-| Источник | Для чего открывать |
+## Composition, brand, and flows
+
+| Source | What to look for |
 | --- | --- |
-| [Refero Styles](https://styles.refero.design/) | Сравнить стили сайтов, шрифты, сетки и файлы `DESIGN.md`. |
-| [GradientDeck UI](https://ui.gradientdeck.com/) | Посмотреть, как составлены `DESIGN.md` для реальных сайтов. |
-| [Godly](https://godly.design/) | Найти выразительные решения для первого экрана и всей страницы. |
-| [Landdding](https://landdding.com/) | Найти референсы лендингов. |
-| [Recent](https://recent.design/) | Посмотреть подборку дизайнерских сайтов. |
-| [DesignBookmark](https://designbookmark.com/) | Найти дополнительные ресурсы по дизайн-задаче. |
-| [Mobbin](https://mobbin.com/) | Изучить реальные экраны и пользовательские сценарии. |
-| [60fps](https://60fps.design/) | Разобрать анимации мобильных интерфейсов по состояниям. |
-| [Footer](https://footer.design/) | Найти примеры структуры и типографики футера. |
-| [Deck.Gallery](https://www.deck.gallery/) | Найти приёмы подачи сложной информации в презентациях. |
-| [on.design](https://on.design/) | Посмотреть работы дизайнерского сообщества. |
-| [posts.design](https://posts.design/) | Найти приёмы вёрстки брендовых публикаций. |
-| [Wonderlist](https://wonderlist.design/) | Посмотреть макеты сайтов для Figma. |
+| [Refero Styles](https://styles.refero.design/) | Compare real site styles, type systems, grids, and `DESIGN.md` files. |
+| [GradientDeck UI](https://ui.gradientdeck.com/) | Study how real sites express design decisions in `DESIGN.md`. |
+| [Godly](https://godly.design/) | Find strong ideas for a first viewport and the full page that follows it. |
+| [Landdding](https://landdding.com/) | Study landing pages by offer, opening composition, and conversion path. |
+| [Recent](https://recent.design/) | Browse curated examples of distinctive websites. |
+| [DesignBookmark](https://designbookmark.com/) | Find specialized resources for a specific design problem. |
+| [Mobbin](https://mobbin.com/) | Examine real product screens, states, and user flows. |
+| [60fps](https://60fps.design/) | Study mobile UI motion by trigger, feedback, and resting state. |
+| [Footer](https://footer.design/) | Find ways to organize footer navigation, typography, and actions. |
+| [Deck.Gallery](https://www.deck.gallery/) | Study how presentations sequence and simplify complex information. |
+| [on.design](https://on.design/) | Browse work from a design community. |
+| [posts.design](https://posts.design/) | Look at brand typography, layout, and image treatments in social posts. |
+| [Wonderlist](https://wonderlist.design/) | Compare website layouts available as Figma designs. |
 
-## Компоненты, шаблоны и визуалы
+## Components, templates, and assets
 
-| Источник | Для чего открывать |
+| Source | What to look for |
 | --- | --- |
-| [21st.dev](https://21st.dev/) | Искать React-компоненты и примеры секций. |
-| [Uiverse](https://uiverse.io/) | Найти небольшие UI-элементы и эффекты с примерами кода. |
-| [beUI](https://beui.dev/) | Изучить анимированные компоненты. |
-| [Motion](https://motionin.design/) | Смотреть интерактивные секции и анимацию для веба. |
-| [Sakuga VFX — галерея](https://sakuga-vfx.vercel.app/gallery/) · [исходники](https://github.com/finktheartist/sakuga-vfx) | Посмотреть анимированные контролы с рисованными эффектами. Если галерея недоступна, начни с репозитория. |
-| [Modulify](https://modulify.ai/) · [шаблоны](https://modulify.ai/templates) | Посмотреть инструменты прототипирования и структуры страниц. |
-| [Iconly](https://iconly.design/) | Найти референсы или подходящие наборы иконок. |
-| [Font In Logo](https://fontinlogo.com/) | Узнать, какие шрифты используют в фирменных знаках. |
-| [Logo To Use](https://www.logotouse.com/) | Посмотреть формы логотипов и условия использования готовых знаков. |
-| [Backgrounds Supply](https://backgrounds.supply/) | Найти фон или направление для него. |
-| [Checklist Design](https://www.checklist.design/) | Проверить состав и состояния страниц и компонентов. |
+| [21st.dev](https://21st.dev/) | Find React components and section ideas. Inspect code and adapt the visual states to your project. |
+| [Uiverse](https://uiverse.io/) | Explore small interface elements, CSS effects, and implementation snippets. |
+| [beUI](https://beui.dev/) | Inspect animated components and the interactions they support. |
+| [Motion web sections](https://motionin.design/) | Examine interactive sections and their treatment of motion and layout. |
+| [Sakuga VFX gallery](https://sakuga-vfx.vercel.app/gallery/) · [source](https://github.com/finktheartist/sakuga-vfx) | Study controls with hand-drawn-style effects. The source provides examples if the gallery is unavailable. |
+| [Modulify](https://modulify.ai/) · [templates](https://modulify.ai/templates) | Explore prototype tools and page structures. |
+| [Iconly](https://iconly.design/) | Find visual references or a coherent set of icons. |
+| [Font In Logo](https://fontinlogo.com/) | Identify typefaces used in brand marks and look for suitable licensed options. |
+| [Logo To Use](https://www.logotouse.com/) | Study logo treatments and check usage terms for supplied assets. |
+| [Backgrounds Supply](https://backgrounds.supply/) | Find background imagery or a direction for an original treatment. |
+| [Checklist Design](https://www.checklist.design/) | Review the elements and states of specific pages and components. |
 
-## Движение, скролл и 2D
+## Motion, scroll, and 2D
 
-| Источник | Для чего открывать |
+| Source | What it is useful for |
 | --- | --- |
-| [Motion](https://github.com/motiondivision/motion) | Анимировать состояния, появление элементов и переходы между макетами. |
-| [Anime.js](https://github.com/juliangarnier/anime) | Делать анимации DOM и SVG, собирать таймлайны. |
-| [GSAP](https://github.com/greensock/GSAP) | Синхронизировать сложные последовательности и сцены, связанные со скроллом. |
-| [Lenis](https://github.com/darkroomengineering/lenis/tree/main) | Управлять плавностью прокрутки, если это нужно сценарию. |
-| [Ola](https://github.com/franciscop/ola) · [Shifty](https://github.com/jeremyckahn/shifty) · [TweenJS](https://github.com/CreateJS/TweenJS) | Интерполировать значения для точечных анимаций или работы с существующим стеком. |
-| [Lottie Web](https://github.com/airbnb/lottie-web) | Проигрывать подготовленные Lottie-анимации. |
-| [Two.js](https://github.com/jonobr1/two.js) | Рисовать и анимировать векторные 2D-сцены. |
-| [Konva](https://github.com/konvajs/konva) | Реализовать интерактивный Canvas с выделением, перетаскиванием и трансформациями. |
-| [Proton](https://github.com/drawcall/Proton) | Реализовать эффекты частиц. |
+| [Motion](https://github.com/motiondivision/motion) | Animate component states, entries and exits, or layout changes. |
+| [Anime.js](https://github.com/juliangarnier/anime) | Animate DOM and SVG properties and compose timelines. |
+| [GSAP](https://github.com/greensock/GSAP) | Coordinate sequences and scroll-linked scenes. |
+| [Lenis](https://github.com/darkroomengineering/lenis/tree/main) | Add interpolated scrolling when the experience needs it. |
+| [Ola](https://github.com/franciscop/ola) · [Shifty](https://github.com/jeremyckahn/shifty) · [TweenJS](https://github.com/CreateJS/TweenJS) | Interpolate values for targeted animation or an existing toolchain. |
+| [Lottie Web](https://github.com/airbnb/lottie-web) | Play prepared Lottie motion assets in the browser. |
+| [Two.js](https://github.com/jonobr1/two.js) | Draw and animate vector 2D scenes. |
+| [Konva](https://github.com/konvajs/konva) | Build interactive canvas surfaces with selection, dragging, and transforms. |
+| [Proton](https://github.com/drawcall/Proton) | Implement particle effects where they serve the interaction. |
 
-## Фоны, 3D и интерактивные сцены
+## Backgrounds, 3D, and immersive scenes
 
-| Источник | Для чего открывать |
+| Source | What it is useful for |
 | --- | --- |
-| [Vanta.js](https://www.vantajs.com/) | Посмотреть готовые анимированные фоны, например для первого экрана. |
-| [Three.js](https://github.com/mrdoob/three.js) · [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Выбрать движок, если интерактивная 3D-сцена нужна по задаче. |
-| [Lume](https://github.com/lume/lume) | Использовать декларативные 3D-элементы в HTML. |
-| [Golden Line — демо](https://starknightt.github.io/golden-line/) · [исходники и промпты](https://github.com/StarKnightt/golden-line) | Разобрать, как звук, камера, освещение и процедурная сцена работают вместе в браузерном 3D. |
-| [Blender](https://github.com/blender/blender) | Создать и экспортировать собственные 3D-ассеты. |
-| [Godot](https://github.com/godotengine/godot) | Собрать отдельную игровую или симуляционную сцену, если она входит в задачу. |
+| [Vanta.js](https://www.vantajs.com/) | Explore animated backgrounds and consider the static fallback. |
+| [Three.js](https://github.com/mrdoob/three.js) · [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Build browser-based 3D when a scene or interaction is central to the brief. |
+| [Lume](https://github.com/lume/lume) | Work with declarative 3D HTML elements. |
+| [Golden Line demo](https://starknightt.github.io/golden-line/) · [source and brief](https://github.com/StarKnightt/golden-line) | Study how sound, camera, lighting, and procedural scenery support a single browser experience. |
+| [Blender](https://github.com/blender/blender) | Create and export original 3D assets. |
+| [Godot](https://github.com/godotengine/godot) | Build an interactive game or simulation scene where it belongs in the brief. |
 
-## Видео, GIF и экспорт
+## Video, GIF, and export
 
-| Источник | Для чего открывать |
+| Source | What it is useful for |
 | --- | --- |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | Посмотреть файлы `MOTION.md`, раскадровки и подходы к созданию роликов. |
-| [Remotion Skills](https://github.com/remotion-dev/skills) | Использовать специализированные инструкции для агента, если видео собирается на Remotion. |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Рендерить анимационные сцены из TypeScript. |
-| [Manim](https://github.com/ManimCommunity/manim) | Делать математические объясняющие анимации. |
-| [gifenc](https://github.com/mattdesl/gifenc) | Кодировать подготовленные кадры в GIF при необходимости. |
-| [Paper Animation](https://paperanimation.ai/) | Посмотреть инструменты для роликов в стилистике бумажной графики. |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | Study `MOTION.md` examples, storyboards, and motion graphics production. |
+| [Remotion Skills](https://github.com/remotion-dev/skills) | Read agent guidance when producing video with Remotion. |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Render animated scenes described in TypeScript. |
+| [Manim](https://github.com/ManimCommunity/manim) | Create explanatory mathematical animations. |
+| [gifenc](https://github.com/mattdesl/gifenc) | Encode prepared frames to GIF when that format is needed. |
+| [Paper Animation](https://paperanimation.ai/) | Explore tools for paper-style video clips. |
